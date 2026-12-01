@@ -120,7 +120,7 @@
  <li><a href="https://www.telemetryapp.io/">Telemetry</a></li>  
   <p>Telemetry provides the most comprehensive and impactful Telegram insights for you and your team.</p>
  <li><a href="https://telemoon.app/">Telemoon</a></li>
-  <p>Free Telegram channel statistics without login: subscriber history, views per post, mentions between channels, ad analytics, full-text search across posts, a bot catalog with monthly users and ads, and an MCP server for AI assistants.</p>
+  <p>Free Telegram channel statistics without login: subscriber history, views per post, mentions between channels, ad analytics, full-text search across posts and a bot catalog with monthly users and ads. A remote MCP server for AI assistants is available with a free account.</p>
  <li><a href="https://github.com/jordanwildon/Telepathy">Telepathy</a></li>
   <p>Public release of Telepathy, an OSINT toolkit for investigating Telegram chats.</p>
  <li><a href="https://telegramchannels.me/">Telegramchannels.me</a></li>
