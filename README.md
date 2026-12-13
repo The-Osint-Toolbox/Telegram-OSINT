@@ -127,6 +127,8 @@
   <p>Telecrack is a search engine enabling you to search telegra.ph</p>
  <li><a href="https://www.telegramdb.org/search">TelegramDB</a></li> 
   <p>A search engine to search for channels, groups, bots and users on Telegram.</p>
+ <li><a href="https://telegramradar.com/en">TelegramRadar</a></li>
+  <p>Directory of 22K+ public Telegram channels and groups and 2.6K+ bots in 11 languages, with member counts checked against t.me and a free data study on channel sizes.</p>
  <li><a href="https://tdirectory.me/">Telegram Directory</a></li> 
   <p>Discover Popular Telegram Channels, Groups, Bots and Games.</p>
  <li><a href="https://www.telegram-finder.io/?utm_source=github&utm_campaign=Telegram-OSINT">Telegram Finder</a></li> 
