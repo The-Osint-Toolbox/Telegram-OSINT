@@ -129,6 +129,8 @@
   <p>A search engine to search for channels, groups, bots and users on Telegram.</p>
  <li><a href="https://telegramradar.com/en">TelegramRadar</a></li>
   <p>Directory of 22K+ public Telegram channels and groups and 2.6K+ bots in 11 languages, with member counts checked against t.me and a free data study on channel sizes.</p>
+ <li><a href="https://apify.com/artem_romanov/telegram-channels">Telegram Channel Scraper</a></li>
+  <p>Paid service (free monthly credits) that exports a public channel's posts, comments, views and reactions and gives one profile row per channel, as CSV, Excel or JSON. Keyword and date filters, new-posts-only runs. No Telegram account needed.</p>
  <li><a href="https://tdirectory.me/">Telegram Directory</a></li> 
   <p>Discover Popular Telegram Channels, Groups, Bots and Games.</p>
  <li><a href="https://www.telegram-finder.io/?utm_source=github&utm_campaign=Telegram-OSINT">Telegram Finder</a></li> 
