@@ -105,6 +105,8 @@
    <p>Check a telephone to see if an accoutn exists.</p>
  <li><a href="https://github.com/robertaitch">Robert Aitch</a></li> 
   <p>Selection of cmd line tools.</p> 
+ <li><a href="https://scrapingrabbit.com/free-tools/telegram-channel-viewer">ScrapingRabbit Telegram Channel Viewer</a></li>
+  <p>Free web tool that reads a public channel from its logged-out t.me/s/ preview, without the app or an account: title, subscriber count, description and the 20 newest posts with dates, views and links. Export the posts to CSV.</p>
  <li><a href="https://statiko.io/">Statiko</a></li>
   <p>Real-time analytics for public Telegram channels: post history with edits and deletions preserved, reach, growth, trending topics, and an MCP connector for AI assistants.</p>
  <li><a href="https://www.telegram-group.com/en/">TelegramGroup</a></li>
