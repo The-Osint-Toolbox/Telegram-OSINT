@@ -107,6 +107,8 @@
   <p>Selection of cmd line tools.</p> 
  <li><a href="https://statiko.io/">Statiko</a></li>
   <p>Real-time analytics for public Telegram channels: post history with edits and deletions preserved, reach, growth, trending topics, and an MCP connector for AI assistants.</p>
+ <li><a href="https://storiesowl.com/en/telegram-stories">StoriesOwl</a></li>
+  <p>View current stories and story albums of public Telegram users by username, without a Telegram account and without appearing in the viewer list.</p>
  <li><a href="https://www.telegram-group.com/en/">TelegramGroup</a></li>
   <p>Search for Telegram, Bots, Channels & Groups.</p>
  <li><a href="https://bellingcat.github.io/telegram-group-joiner/">Telegram Group Joiner</a></li>
