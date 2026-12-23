@@ -137,6 +137,8 @@
   <p>Telegram uses limits to ensure that users follow Fair Usage Policy and to keep the service running.</p>
  <li><a href="https://github.com/Ironship/TelegramOSINTPolo">Telegram OSINT Polo</a></li> 
    <p>The app is used to download posts from Telegram feeds and save them to text files for later OSINT AI use.</p>
+ <li><a href="https://github.com/MegaStretch23/telegram-channel-scraper-examples">Telegram Channel Scraper Examples</a></li>
+  <p>A free Python script that reads a public channel through the logged-out t.me/s/ preview, plus an example call to a paid hosted scraper on Apify. No Telegram account needed.</p>
  <li><a href="https://github.com/unnohwn/telegram-scraper">Telegram Scraper</a></li> 
   <p>A Python script that allows you to scrape messages and media from Telegram channels using the Telethon library.</p>
  <li><a href="https://xtea.io/ts_en.html#gsc.tab=0">Telegram Search Engine</a></li> 
