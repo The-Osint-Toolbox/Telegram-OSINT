@@ -89,6 +89,8 @@
   <p>Search engine for Telegram profiles, groups, channels and messages from public chats, with name history and profile tracking. Free with registration.</p>
  <li><a href="https://github.com/IvanGlinkin/CCTV">CCTV</a></li>(Currentlt Not Working)
   <p>Close-Circuit Telegram Vision revolutionizes location tracking, offering precise tracking within 50-100 meters.</p>
+ <li><a href="https://chatcrawler.app/">ChatCrawler</a></li>
+  <p>ChatCrawler is a search engine for public Telegram: 92M+ channels and groups. Find channels, groups and bots by topic or name, search inside posts and group messages, view channel statistics with a fake subscriber check. Free to start, with an API and MCP server.</p>
  <li><a href="https://combot.org/top/telegram/groups">Combot</a></li> 
   <p>Combot is a community management tool for Telegram.</p>
  <li><a href="https://fragment.com/numbers">Fragment</a></li>
