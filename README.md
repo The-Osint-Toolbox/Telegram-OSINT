@@ -97,6 +97,8 @@
   <p>Trade IDs not tied to a SIM card which allow logging into Telegram with your blockchain account.</p> 
  <li><a href="https://github.com/Alb-310/Geogramint">Geogramint</a></li>(Currentlt Not Working)
   <p>An OSINT Geolocalization tool for Telegram that find nearby users and groups.</p>
+ <li><a href="https://groundsocial.dev/telegram-api">Groundsocial</a></li>
+  <p>Paid API (100 free credits to start) that returns public channel profiles, channel posts with views and reactions, single posts, post comments and channel search as JSON. No Telegram account needed. Also covers other social platforms with the same key.</p>
  <li><a href="https://github.com/zqtay/Telegram-Message-Analyzer">Message Analyzer</a></li>
   <p>Process the exported Telegram chat history .html and generate a report message count by date, and most used words.</p>
  <li><a href="https://lurkapi.com/docs/telegram">LurkAPI</a></li>
