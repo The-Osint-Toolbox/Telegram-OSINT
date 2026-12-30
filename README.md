@@ -109,6 +109,8 @@
   <p>Free, open-source app that crawls the public Telegram channels you choose, maps who forwards and mentions whom, finds the communities among them and ranks the channels, then writes an interactive network map with tables and data files. Runs on your own computer with your own Telegram API credentials.</p>
  <li><a href="https://github.com/robertaitch">Robert Aitch</a></li> 
   <p>Selection of cmd line tools.</p> 
+ <li><a href="https://scrapingrabbit.com/free-tools/telegram-channel-viewer">ScrapingRabbit Telegram Channel Viewer</a></li>
+  <p>Free web tool that reads a public channel from its logged-out t.me/s/ preview, without the app or an account: title, subscriber count, description and the 20 newest posts with dates, views and links. Export the posts to CSV.</p>
  <li><a href="https://statiko.io/">Statiko</a></li>
   <p>Real-time analytics for public Telegram channels: post history with edits and deletions preserved, reach, growth, trending topics, and an MCP connector for AI assistants.</p>
  <li><a href="https://www.telegram-group.com/en/">TelegramGroup</a></li>
